@@ -7,9 +7,6 @@ function SiteLayout({ children, theme, onToggleTheme }) {
       <SiteHeader theme={theme} onToggleTheme={onToggleTheme} />
       <main className="site-main">{children}</main>
       <SiteFooter />
-      <a className="back-to-top" href="#top" aria-label="Back to top">
-        ↑
-      </a>
     </div>
   );
 }
